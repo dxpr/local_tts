@@ -17,65 +17,65 @@
  */
 
 .local-tts-container {
-  --ltt-color-text: var(--gin-color-text, var(--color-text, #222330));
-  --ltt-color-text-muted: var(--gin-color-text-light, var(--color-gray-600, #5a5a5a));
-  --ltt-color-focus: var(--gin-color-primary, var(--color-absolutezero, #003cc5));
-  --ltt-color-focus-ring: var(--gin-color-focus, var(--color-focus, #003cc5));
-  --ltt-color-focus-offset: var(--gin-bg-layer, #fff);
-  --ltt-color-border: var(--gin-border-color, var(--color-gray-200, #d3d4d9));
-  --ltt-color-border-hover: var(--gin-border-color-layer, var(--color-gray-500, #8e929c));
-  --ltt-color-track: var(--gin-border-color, var(--color-gray-200, #d3d4d9));
-  --ltt-color-thumb: var(--gin-color-primary, var(--color-absolutezero, #003cc5));
-  --ltt-color-select-bg: var(--gin-bg-layer, #fff);
-  --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--color-gray-050, #f3f4f9));
+  --ltt-color-text: var(--gin-color-text, var(--admin-color-text, var(--color-text, #222330)));
+  --ltt-color-text-muted: var(--gin-color-text-light, var(--admin-color-text-soft, var(--color-gray-600, #5a5a5a)));
+  --ltt-color-focus: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #003cc5)));
+  --ltt-color-focus-ring: var(--gin-color-focus, var(--admin-color-focus, var(--color-focus, #003cc5)));
+  --ltt-color-focus-offset: var(--gin-bg-layer, var(--admin-color-bg-surface, #fff));
+  --ltt-color-border: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #d3d4d9)));
+  --ltt-color-border-hover: var(--gin-border-color-layer, var(--admin-color-border, var(--color-gray-500, #8e929c)));
+  --ltt-color-track: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #d3d4d9)));
+  --ltt-color-thumb: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #003cc5)));
+  --ltt-color-select-bg: var(--gin-bg-layer, var(--admin-color-bg-surface, #fff));
+  --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--admin-color-bg-item, var(--color-gray-050, #f3f4f9)));
 }
 
 /* Gin's own dark mode toggle (class on <html>). */
 .gin--dark-mode .local-tts-container {
-  --ltt-color-text: var(--gin-color-text, var(--color-text, #e5e5e5));
-  --ltt-color-text-muted: var(--gin-color-text-light, var(--color-gray-600, #e5e5e5));
-  --ltt-color-focus: var(--gin-color-primary, var(--color-absolutezero, #6db3f2));
-  --ltt-color-focus-ring: var(--gin-color-focus, var(--color-focus, #6db3f2));
-  --ltt-color-focus-offset: var(--gin-bg-layer, #1a1a1a);
-  --ltt-color-border: var(--gin-border-color, var(--color-gray-200, #555));
-  --ltt-color-border-hover: var(--gin-border-color-layer, var(--color-gray-500, #888));
-  --ltt-color-track: var(--gin-border-color, var(--color-gray-200, #444));
-  --ltt-color-thumb: var(--gin-color-primary, var(--color-absolutezero, #6db3f2));
-  --ltt-color-select-bg: var(--gin-bg-layer, #2a2a2a);
-  --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--color-gray-050, #333));
+  --ltt-color-text: var(--gin-color-text, var(--admin-color-text, var(--color-text, #e5e5e5)));
+  --ltt-color-text-muted: var(--gin-color-text-light, var(--admin-color-text-soft, var(--color-gray-600, #e5e5e5)));
+  --ltt-color-focus: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #6db3f2)));
+  --ltt-color-focus-ring: var(--gin-color-focus, var(--admin-color-focus, var(--color-focus, #6db3f2)));
+  --ltt-color-focus-offset: var(--gin-bg-layer, var(--admin-color-bg-surface, #1a1a1a));
+  --ltt-color-border: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #555)));
+  --ltt-color-border-hover: var(--gin-border-color-layer, var(--admin-color-border, var(--color-gray-500, #888)));
+  --ltt-color-track: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #444)));
+  --ltt-color-thumb: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #6db3f2)));
+  --ltt-color-select-bg: var(--gin-bg-layer, var(--admin-color-bg-surface, #2a2a2a));
+  --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--admin-color-bg-item, var(--color-gray-050, #333)));
   --ltt-color-icon-filter: invert(1);
 }
 
 /* System preference dark (Claro or Gin "auto" mode). */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .local-tts-container {
-    --ltt-color-text: var(--gin-color-text, var(--color-text, #e5e5e5));
-    --ltt-color-text-muted: var(--gin-color-text-light, var(--color-gray-600, #e5e5e5));
-    --ltt-color-focus: var(--gin-color-primary, var(--color-absolutezero, #6db3f2));
-    --ltt-color-focus-ring: var(--gin-color-focus, var(--color-focus, #6db3f2));
-    --ltt-color-focus-offset: var(--gin-bg-layer, #1a1a1a);
-    --ltt-color-border: var(--gin-border-color, var(--color-gray-200, #555));
-    --ltt-color-border-hover: var(--gin-border-color-layer, var(--color-gray-500, #888));
-    --ltt-color-track: var(--gin-border-color, var(--color-gray-200, #444));
-    --ltt-color-thumb: var(--gin-color-primary, var(--color-absolutezero, #6db3f2));
-    --ltt-color-select-bg: var(--gin-bg-layer, #2a2a2a);
-    --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--color-gray-050, #333));
+    --ltt-color-text: var(--gin-color-text, var(--admin-color-text, var(--color-text, #e5e5e5)));
+    --ltt-color-text-muted: var(--gin-color-text-light, var(--admin-color-text-soft, var(--color-gray-600, #e5e5e5)));
+    --ltt-color-focus: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #6db3f2)));
+    --ltt-color-focus-ring: var(--gin-color-focus, var(--admin-color-focus, var(--color-focus, #6db3f2)));
+    --ltt-color-focus-offset: var(--gin-bg-layer, var(--admin-color-bg-surface, #1a1a1a));
+    --ltt-color-border: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #555)));
+    --ltt-color-border-hover: var(--gin-border-color-layer, var(--admin-color-border, var(--color-gray-500, #888)));
+    --ltt-color-track: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #444)));
+    --ltt-color-thumb: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #6db3f2)));
+    --ltt-color-select-bg: var(--gin-bg-layer, var(--admin-color-bg-surface, #2a2a2a));
+    --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--admin-color-bg-item, var(--color-gray-050, #333)));
     --ltt-color-icon-filter: invert(1);
   }
 }
 
 /* Explicit dark toggle via data-theme attribute. */
 :root[data-theme="dark"] .local-tts-container {
-  --ltt-color-text: var(--gin-color-text, var(--color-text, #e5e5e5));
-  --ltt-color-text-muted: var(--gin-color-text-light, var(--color-gray-600, #e5e5e5));
-  --ltt-color-focus: var(--gin-color-primary, var(--color-absolutezero, #6db3f2));
-  --ltt-color-focus-ring: var(--gin-color-focus, var(--color-focus, #6db3f2));
-  --ltt-color-focus-offset: var(--gin-bg-layer, #1a1a1a);
-  --ltt-color-border: var(--gin-border-color, var(--color-gray-200, #555));
-  --ltt-color-border-hover: var(--gin-border-color-layer, var(--color-gray-500, #888));
-  --ltt-color-track: var(--gin-border-color, var(--color-gray-200, #444));
-  --ltt-color-thumb: var(--gin-color-primary, var(--color-absolutezero, #6db3f2));
-  --ltt-color-select-bg: var(--gin-bg-layer, #2a2a2a);
-  --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--color-gray-050, #333));
+  --ltt-color-text: var(--gin-color-text, var(--admin-color-text, var(--color-text, #e5e5e5)));
+  --ltt-color-text-muted: var(--gin-color-text-light, var(--admin-color-text-soft, var(--color-gray-600, #e5e5e5)));
+  --ltt-color-focus: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #6db3f2)));
+  --ltt-color-focus-ring: var(--gin-color-focus, var(--admin-color-focus, var(--color-focus, #6db3f2)));
+  --ltt-color-focus-offset: var(--gin-bg-layer, var(--admin-color-bg-surface, #1a1a1a));
+  --ltt-color-border: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #555)));
+  --ltt-color-border-hover: var(--gin-border-color-layer, var(--admin-color-border, var(--color-gray-500, #888)));
+  --ltt-color-track: var(--gin-border-color, var(--admin-color-border, var(--color-gray-200, #444)));
+  --ltt-color-thumb: var(--gin-color-primary, var(--admin-color-primary, var(--color-absolutezero, #6db3f2)));
+  --ltt-color-select-bg: var(--gin-bg-layer, var(--admin-color-bg-surface, #2a2a2a));
+  --ltt-color-select-disabled-bg: var(--gin-bg-layer2, var(--admin-color-bg-item, var(--color-gray-050, #333)));
   --ltt-color-icon-filter: invert(1);
 }

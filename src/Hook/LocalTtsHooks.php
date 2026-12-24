@@ -242,8 +242,8 @@ final class LocalTtsHooks {
     $theme = $this->themeManager->getActiveTheme()->getName();
     $base_themes = array_keys($this->themeManager->getActiveTheme()->getBaseThemeExtensions());
 
-    if ($theme === 'gin' || in_array('gin', $base_themes, TRUE)
-        || $theme === 'claro' || in_array('claro', $base_themes, TRUE)) {
+    // Drupal 12 replaces Gin and Claro with default_admin.
+    if (array_intersect(['gin', 'claro', 'default_admin'], [$theme, ...$base_themes])) {
       $attachments['#attached']['library'][] = 'local_tts/player-gin';
     }
     elseif ($theme === 'dxpr_theme' || in_array('dxpr_theme', $base_themes, TRUE)) {
