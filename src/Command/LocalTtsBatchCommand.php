@@ -4,6 +4,7 @@ namespace Drupal\local_tts\Command;
 
 use Drupal\Core\Config\ConfigFactoryInterface;
 use Drupal\Core\Entity\EntityTypeManagerInterface;
+use Drupal\Core\TypedData\TranslatableInterface;
 use Drupal\local_tts\Service\TtsBatchService;
 use Drupal\local_tts\TtsService;
 use Symfony\Component\Console\Attribute\AsCommand;
@@ -137,7 +138,7 @@ class LocalTtsBatchCommand extends LocalTtsCommandBase {
 
         // Get translation.
         $langcode = $entity_data['langcode'] ?? $entity->language()->getId();
-        if ($entity->hasTranslation($langcode)) {
+        if ($entity instanceof TranslatableInterface && $entity->hasTranslation($langcode)) {
           $entity = $entity->getTranslation($langcode);
         }
 

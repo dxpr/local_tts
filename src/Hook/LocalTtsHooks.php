@@ -132,7 +132,7 @@ final class LocalTtsHooks {
    */
   #[Hook('entity_update')]
   public function entityUpdate(EntityInterface $entity) {
-    $original = method_exists($entity, 'getOriginal') ? $entity->getOriginal() : ($entity->original ?? NULL);
+    $original = $this->getOriginal($entity);
     $tts_service = $this->localTtsTtsService;
     $translations = $entity instanceof
     TranslatableInterface ? $entity->getTranslationLanguages() : [$entity->language()->getId() => $entity->language()];
@@ -151,6 +151,18 @@ final class LocalTtsHooks {
       $tts_service->deleteAudioForEntityTranslation($entity->getEntityTypeId(), $entity->id(), $langcode);
       _local_tts_auto_generate($translation);
     }
+  }
+
+  /**
+   * Returns the entity as it was before the save.
+   */
+  private function getOriginal(object $entity): ?EntityInterface {
+    // getOriginal() exists from Drupal 11.2; older cores only set ->original.
+    // Typed as object so PHPStan does not flag method_exists() as always true.
+    if (method_exists($entity, 'getOriginal')) {
+      return $entity->getOriginal();
+    }
+    return $entity->original ?? NULL;
   }
 
   /**

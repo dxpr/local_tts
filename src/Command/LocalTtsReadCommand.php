@@ -105,14 +105,11 @@ class LocalTtsReadCommand extends LocalTtsPlaybackCommandBase {
     $output->writeln("Length: " . mb_strlen($text) . " characters");
     $output->writeln('');
 
-    // Get language from entity if available.
-    $entity_language = NULL;
-    if (method_exists($entity, 'language')) {
-      $entity_language = $entity->language()->getId();
-    }
+    // Get language from entity.
+    $entity_language = $entity->language()->getId();
 
     $config = $this->configFactory->get('local_tts.settings');
-    $language = $this->optionValue($input, 'language') ?? $entity_language ?? 'en';
+    $language = $this->optionValue($input, 'language') ?? $entity_language;
     $voice = $this->optionValue($input, 'voice') ?? $this->ttsService->getDefaultVoice($language);
     $speed = $this->optionValue($input, 'speed') ?? $config->get('default_speed') ?? 1.0;
 
