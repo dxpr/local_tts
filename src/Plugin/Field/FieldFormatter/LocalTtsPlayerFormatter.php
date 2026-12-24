@@ -182,7 +182,7 @@ final class LocalTtsPlayerFormatter extends FormatterBase implements ContainerFa
       ? $this->t('Volume control: Shown')
       : $this->t('Volume control: Hidden');
 
-    $wrapper_classes = trim($this->getSetting('wrapper_classes'));
+    $wrapper_classes = trim($this->getSetting('wrapper_classes'), " \n\r\t\v\0");
     if (!empty($wrapper_classes)) {
       $summary[] = $this->t('Custom classes: @classes', ['@classes' => $wrapper_classes]);
     }

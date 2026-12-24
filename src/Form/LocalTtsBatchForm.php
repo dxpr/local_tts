@@ -82,7 +82,7 @@ final class LocalTtsBatchForm extends FormBase {
     $form['drush_info'] = [
       '#type' => 'details',
       '#title' => $this->t('Alternative: Drush Command'),
-      '#description' => $this->t('<p><strong>For automation or CLI preference, use the Drush command:</strong></p><pre>drush local-tts:batch --entity-type=node --bundle=article --language=en --limit=10</pre><p>Options: <code>--force</code> (regenerate), <code>--updated-after=2025-01-01</code> (date filter)</p>'),
+      '#description' => $this->t('<p><strong>For automation or CLI preference, use the Drush command:</strong></p><pre>drush local-tts:batch --entity-type=node --bundle=article --language=en --limit=10</pre><p>Options: <code>--force</code> (regenerate), <code>--updated-after=2025-01-01</code> (date filter)</p><p>On Drupal 12, use <code>vendor/bin/dr</code> instead of <code>drush</code>.</p>'),
       '#open' => FALSE,
     ];
 

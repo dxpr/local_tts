@@ -56,6 +56,8 @@ generate and hear the audio.
 drush local-tts:test "Hello World"
 ```
 
+On Drupal 12, run `vendor/bin/dr local-tts:test "Hello World"` instead.
+
 ![Test Local TTS form](../images/test-form.jpg)
 
 If you hear audio, the installation is working. If not, expand the

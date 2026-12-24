@@ -122,7 +122,7 @@ class TtsTextExtractor {
     $text = preg_replace('/([.!?])\s*\.(\s)/', '$1$2', $text);
     $text = preg_replace('/\s+/', ' ', $text);
 
-    return trim($text);
+    return trim($text, " \n\r\t\v\0");
   }
 
   /**

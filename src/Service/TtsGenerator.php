@@ -135,7 +135,7 @@ class TtsGenerator {
           $boundary = mb_strrpos($prefix, ' ');
           $length = $boundary !== FALSE && $boundary > 0 ? $boundary : $maxLength;
           $chunks[] = mb_substr($sentence, 0, $length);
-          $sentence = ltrim(mb_substr($sentence, $length));
+          $sentence = ltrim(mb_substr($sentence, $length), " \n\r\t\v\0");
         }
       }
       $candidate = $currentChunk === '' ? $sentence : $currentChunk . ' ' . $sentence;

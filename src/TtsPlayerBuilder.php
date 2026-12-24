@@ -209,7 +209,7 @@ class TtsPlayerBuilder implements TrustedCallbackInterface {
    */
   protected function buildContainer(array $settings, string $id): array {
     $classes = ['local-tts-container', 'local-tts-initializing'];
-    $custom = trim($settings['wrapper_classes'] ?? '');
+    $custom = trim($settings['wrapper_classes'] ?? '', " \n\r\t\v\0");
     if (!empty($custom)) {
       foreach (array_filter(explode(' ', $custom)) as $class) {
         $classes[] = Html::cleanCssIdentifier($class);

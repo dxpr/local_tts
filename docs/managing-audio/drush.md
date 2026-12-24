@@ -1,5 +1,9 @@
 # Drush Commands
 
+On Drupal 12 use Drupal's own console instead, because Drush 15 does not
+load the commands of modules. The commands, aliases and options are the
+same: `vendor/bin/dr local-tts:voices`.
+
 ## Test TTS generation
 
 Generate speech from arbitrary text. By default plays the audio
