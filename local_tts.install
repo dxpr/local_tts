@@ -178,9 +178,9 @@ function local_tts_requirements($phase) {
         'title' => t('Local TTS bundled files'),
         'value' => t('Missing'),
         'description' => implode(', ', $issues) . '. ' .
-        t('Run: <code>cd @module && composer run download-files</code>', [
-          '@module' => $module_path,
-        ]),
+          t('Run: <code>cd @module && composer run download-files</code>', [
+            '@module' => $module_path,
+          ]),
         'severity' => (enum_exists(RequirementSeverity::class) ? RequirementSeverity::Error : REQUIREMENT_ERROR),
       ];
     }
