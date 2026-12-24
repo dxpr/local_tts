@@ -109,7 +109,7 @@ class LocalTtsPlayer extends FieldPluginBase {
       return '';
     }
 
-    $classes = trim($this->options['wrapper_classes'] ?? '');
+    $classes = trim($this->options['wrapper_classes'] ?? '', " \n\r\t\v\0");
 
     $build = [
       '#create_placeholder' => TRUE,

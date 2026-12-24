@@ -125,7 +125,7 @@ class TtsCachePlayer extends FieldPluginBase {
     $url = $this->fileUrlGenerator->generateAbsoluteString($uri);
     $langcode = $this->getValue($values, 'language') ?: 'en';
 
-    $classes = trim($this->options['wrapper_classes'] ?? 'local-tts-compact');
+    $classes = trim($this->options['wrapper_classes'] ?? 'local-tts-compact', " \n\r\t\v\0");
 
     $build = $this->playerBuilder->buildFilePlayer($url, $langcode, [
       'show_voice_selector' => (bool) $this->options['show_voice_selector'],

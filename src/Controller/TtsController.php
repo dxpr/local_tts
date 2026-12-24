@@ -191,7 +191,7 @@ final class TtsController extends ControllerBase {
       // Render-based text extraction captures computed fields.
       $text = $this->ttsService->extractTextFromEntity($entity, $fields);
 
-      if (empty(trim($text))) {
+      if (empty(trim($text, " \n\r\t\v\0"))) {
         return new JsonResponse([
           'error' => 'Bad Request',
           'message' => 'No text content found in entity',
