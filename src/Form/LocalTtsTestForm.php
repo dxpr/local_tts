@@ -180,9 +180,9 @@ final class LocalTtsTestForm extends FormBase {
 
         $form['results']['status'] = [
           '#markup' => '<div class="messages messages--status">' .
-            $this->t('✓ Audio generated successfully! File size: @size', [
-              '@size' => $file_size,
-            ]) . '</div>',
+          $this->t('✓ Audio generated successfully! File size: @size', [
+            '@size' => $file_size,
+          ]) . '</div>',
         ];
 
         $form['results']['player'] = [
@@ -199,9 +199,9 @@ final class LocalTtsTestForm extends FormBase {
 
         $form['results']['timing'] = [
           '#markup' => '<p><small>' .
-            $this->t('Generation time: @time seconds', [
-              '@time' => number_format($generation_time, 2),
-            ]) . '</small></p>',
+          $this->t('Generation time: @time seconds', [
+            '@time' => number_format($generation_time, 2),
+          ]) . '</small></p>',
         ];
 
         $form['results']['download'] = [
@@ -217,7 +217,7 @@ final class LocalTtsTestForm extends FormBase {
       else {
         $form['error'] = [
           '#markup' => '<div class="messages messages--error">' .
-            $this->t('Unable to generate audio. Please try again or contact support if this continues.') . '</div>',
+          $this->t('Unable to generate audio. Please try again or contact support if this continues.') . '</div>',
         ];
       }
     }
@@ -225,27 +225,27 @@ final class LocalTtsTestForm extends FormBase {
       // Validation errors - user can fix these.
       $form['error'] = [
         '#markup' => '<div class="messages messages--error">' .
-          $this->t('Please check your input: @message', [
-            '@message' => $e->getMessage(),
-          ]) . '</div>',
+        $this->t('Please check your input: @message', [
+          '@message' => $e->getMessage(),
+        ]) . '</div>',
       ];
     }
     catch (\RuntimeException $e) {
       // Service errors - not user's fault, server-side issues.
       $form['error'] = [
         '#markup' => '<div class="messages messages--error">' .
-          $this->t('Something went wrong: @message', [
-            '@message' => $e->getMessage(),
-          ]) . '</div>',
+        $this->t('Something went wrong: @message', [
+          '@message' => $e->getMessage(),
+        ]) . '</div>',
       ];
     }
     catch (\Exception $e) {
       // Unexpected errors - provide technical detail but reassure user.
       $form['error'] = [
         '#markup' => '<div class="messages messages--error">' .
-          $this->t('An unexpected error occurred: @message', [
-            '@message' => $e->getMessage(),
-          ]) . '</div>',
+        $this->t('An unexpected error occurred: @message', [
+          '@message' => $e->getMessage(),
+        ]) . '</div>',
       ];
     }
 
