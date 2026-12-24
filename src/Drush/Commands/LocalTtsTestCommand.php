@@ -2,8 +2,8 @@
 
 namespace Drupal\local_tts\Drush\Commands;
 
+use Drupal\Core\DependencyInjection\AutowireTrait;
 use Drupal\local_tts\Command\LocalTtsTestCommand as BaseCommand;
-use Drush\Commands\AutowireTrait;
 use Symfony\Component\Console\Attribute\AsCommand;
 
 /**
