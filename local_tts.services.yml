@@ -31,3 +31,7 @@ services:
       - '@entity_field.manager'
       - '@entity_type.manager'
       - '@theme.manager'
+
+  Drupal\local_tts\Hook\LocalTtsViewsHooks:
+    class: Drupal\local_tts\Hook\LocalTtsViewsHooks
+    autowire: true
