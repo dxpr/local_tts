@@ -113,6 +113,9 @@ use a dedicated queue runner:
 drush queue:run local_tts_generate
 ```
 
+The console of Drupal 12 has no command for a single queue; there,
+`vendor/bin/dr system:cron` runs cron, which also processes the queue.
+
 ## Playback progress
 
 The player saves playback position to `localStorage` every 5 seconds.

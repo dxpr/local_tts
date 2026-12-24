@@ -58,3 +58,5 @@ Three cleanup mechanisms run during cron:
 # Clear all cached audio files and database records
 drush local-tts:cache-clear
 ```
+
+On Drupal 12, run `vendor/bin/dr local-tts:cache-clear` instead.

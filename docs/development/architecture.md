@@ -1,8 +1,10 @@
 # Architecture
 
 The module uses a service-oriented architecture. Core services are
-registered in `local_tts.services.yml`; Drush commands in
-`drush.services.yml`.
+registered in `local_tts.services.yml`. The console commands are in
+`src/Command`; `vendor/bin/dr` (Drupal 11.4 and later) finds them there,
+and the subclasses in `src/Drush/Commands` make them available to
+Drush 12.5 and 13.
 
 ## PHP services
 

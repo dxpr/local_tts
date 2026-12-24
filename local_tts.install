@@ -354,7 +354,7 @@ function local_tts_requirements($phase) {
         // Warn if over 80% of limit.
         if ($percent_used > 80) {
           $requirements['local_tts_cache_size']['severity'] = (enum_exists(RequirementSeverity::class) ? RequirementSeverity::Warning : REQUIREMENT_WARNING);
-          $requirements['local_tts_cache_size']['description'] = t('Cache is nearly full. Consider running <code>drush local-tts:cache-clear</code>');
+          $requirements['local_tts_cache_size']['description'] = t('Cache is nearly full. Consider running <code>drush local-tts:cache-clear</code> (on Drupal 12: <code>vendor/bin/dr local-tts:cache-clear</code>)');
         }
       }
     }

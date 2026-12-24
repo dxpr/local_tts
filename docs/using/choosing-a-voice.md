@@ -169,3 +169,5 @@ drush local-tts:voices --language=es
 # Test a specific voice
 drush local-tts:test "Hello World" --voice=bf_emma
 ```
+
+On Drupal 12, use `vendor/bin/dr` instead of `drush`.

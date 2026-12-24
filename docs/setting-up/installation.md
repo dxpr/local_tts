@@ -85,6 +85,8 @@ drush en local_tts -y
 drush local-tts:test "Hello World"
 ```
 
+On Drupal 12, run `vendor/bin/dr local-tts:test "Hello World"` instead.
+
 If the test produces audio, the installation is complete. Visit
 `/admin/config/media/local-tts` to configure the eSpeak NG data path and
 other settings (see [Configuration](configuration.md)).

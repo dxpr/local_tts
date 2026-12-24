@@ -46,4 +46,5 @@ drush local-tts:batch --entity-type=node \
   --bundle=article --dry-run
 ```
 
-See [Drush Commands](drush.md) for the full option reference.
+On Drupal 12, run `vendor/bin/dr local-tts:batch` instead. See
+[Drush Commands](drush.md) for the full option reference.
