@@ -37,7 +37,7 @@ across 9 languages.
 
 ### Drupal
 
-- Drupal 9, 10, or 11
+- Drupal 10.3, 11, or 12
 - Node module (core)
 
 ### System Dependencies
